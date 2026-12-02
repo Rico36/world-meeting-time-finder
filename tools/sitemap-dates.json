@@ -1,7 +1,7 @@
 {
 "daylight-saving-holidays.html": {
-"date": "2026-09-14",
-"hash": "58d2b1e2453e9fb4abc99cc1aa43c0392c4ebd67"
+"date": "2026-12-02",
+"hash": "6dadb666fb1a4905a6cc8ea48a505b4b44f1423f"
 },
 "holiday-data-accuracy.html": {
 "date": "2026-09-14",
@@ -12,8 +12,8 @@
 "hash": "466b7fac40efc12076704ac3a15e19f218c28cc7"
 },
 "holidays/albania.html": {
-"date": "2026-12-01",
-"hash": "704ae988322a965661891c3502c8285bed495a50"
+"date": "2026-12-02",
+"hash": "3820e61c16146192f231d7c855cf95846cea8cd3"
 },
 "holidays/algeria.html": {
 "date": "2026-12-01",
@@ -36,8 +36,8 @@
 "hash": "f69eabaec0ab06a714aba4519cf803f716306b40"
 },
 "holidays/antarctica.html": {
-"date": "2026-09-14",
-"hash": "3daaceaae52389b9475024623ea366c19bdc8bd6"
+"date": "2026-12-02",
+"hash": "c62dc4166c0ea35d334b41231323db6180b1e0b7"
 },
 "holidays/antigua-and-barbuda.html": {
 "date": "2026-12-01",
@@ -164,12 +164,12 @@
 "hash": "dec40e63fc97ccbc38de04a4f24efcea516b4d48"
 },
 "holidays/central-african-republic.html": {
-"date": "2026-12-01",
-"hash": "95d77cffbe2814bcc9731f7881278d857cd1c669"
+"date": "2026-12-02",
+"hash": "525a5190f40edab860c2d860a33af5948c947bcc"
 },
 "holidays/chad.html": {
-"date": "2026-12-01",
-"hash": "1e56bb7bea196faa78e1861571257c51b848b808"
+"date": "2026-12-02",
+"hash": "352b4528d627f4fdb3ac950d392153e09944a190"
 },
 "holidays/chile.html": {
 "date": "2026-12-01",
@@ -684,8 +684,8 @@
 "hash": "e0fa2e350de8513a0d498ba0058c165f041f0ea2"
 },
 "holidays/portugal.html": {
-"date": "2026-12-01",
-"hash": "9181d109ab9d1595f3ae382731f50bea10161cfc"
+"date": "2026-12-02",
+"hash": "7e5d98c5b759aca196054d30e8e4a5edfdd24d02"
 },
 "holidays/puerto-rico.html": {
 "date": "2026-12-01",
@@ -696,8 +696,8 @@
 "hash": "e0b05451c60e421ab69e5c26b6a808fdffa90f40"
 },
 "holidays/romania.html": {
-"date": "2026-12-01",
-"hash": "0c1f48f05f00544003e17720136bbdd1f1deb618"
+"date": "2026-12-02",
+"hash": "cdd165d6b9fdb2759337200bb959e69125f25b0d"
 },
 "holidays/russia.html": {
 "date": "2026-12-01",
@@ -956,8 +956,8 @@
 "hash": "64c04612714c206ed304881096b57bd18dde52c4"
 },
 "meeting-time-zone-converter.html": {
-"date": "2026-09-14",
-"hash": "24cb9eba5e52ef16891bcf648e957d73b95f0f2c"
+"date": "2026-12-02",
+"hash": "77f87b24e43bd04522f5d957d9ec2270390ee329"
 },
 "privacy.html": {
 "date": "2026-09-14",
